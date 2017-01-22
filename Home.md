@@ -8,3 +8,6 @@ TODO
 * Actual gameplay
 * iugggaaa iuggoo sound... + increase speed
 * character waving
+* sound for death, background music
+* TITLE: WAVES OF EMOTIONS
+* Do something with the Angler fish
