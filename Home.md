@@ -6,3 +6,5 @@ TODO
 * Bubble effects behind sub
 * Fix sonar to not interact with stuff
 * Actual gameplay
+* iugggaaa iuggoo sound... + increase speed
+* character waving
